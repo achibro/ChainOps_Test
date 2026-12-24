@@ -1,0 +1,19 @@
+{
+  "name": "chainops-monitor-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "build": "hardhat compile",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "emit:local": "node scripts/emit-local.mjs",
+    "close-window:local": "node scripts/close-window-local.mjs"
+  },
+  "devDependencies": {
+    "hardhat": "3.24.0",
+    "viem": "2.58.8"
+  }
+}
